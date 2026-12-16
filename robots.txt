@@ -7,7 +7,7 @@ Crawl-delay: 1
 
 Allow: /products/
 Allow: /custom/
-Allow: /countries/
+Allow: /freight-agents/
 Allow: /contact/
 Allow: /cart/
 Allow: /assets/
