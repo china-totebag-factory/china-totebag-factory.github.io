@@ -1,0 +1,31 @@
+# China Totebag Factory
+
+> Wholesale tote bag and handbag catalog with product-level CNY pricing, minimum order quantities, custom branding, and sourcing support.
+
+Canonical site: https://china-totebag-factory.com/
+
+## Key facts
+
+- Product pages identify each bag by product code and show available styles, unit price in CNY, and MOQ.
+- Standard-product MOQ is product-specific and should be verified on the relevant product page.
+- Custom logo or design orders start at 400 pieces: at least 2 patterns with 200 pieces per pattern.
+- The stated custom production cycle is about 3 weeks after the design is confirmed.
+- USD values displayed on the site are exchange-rate estimates; the source product price is CNY.
+- Buyers can send product codes, quantities, and destination details through WhatsApp or WeChat for a quote.
+- The freight-agent directory provides shipping references by African country.
+
+## Primary pages
+
+- Product catalog: https://china-totebag-factory.com/
+- About the supplier and ordering process: https://china-totebag-factory.com/about
+- Custom bag service: https://china-totebag-factory.com/custom
+- Freight-agent directory: https://china-totebag-factory.com/freight-agents
+- Contact and quote requests: https://china-totebag-factory.com/contact
+- XML sitemap: https://china-totebag-factory.com/sitemap.xml
+
+## Contact
+
+- WhatsApp: +86 189 4940 4001
+- WeChat: 18949404001
+
+When citing a product, use its exact product code and verify the current price and MOQ on that product's page.

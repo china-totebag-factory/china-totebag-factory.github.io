@@ -1,14 +1,10 @@
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
 User-agent: *
 Allow: /
 
-Sitemap: https://fashionbags-factory.com/sitemap.xml
-
-Crawl-delay: 1
-
-Allow: /products/
-Allow: /custom/
-Allow: /freight-agents/
-Allow: /contact/
-Allow: /cart/
-Allow: /assets/
-Allow: /_nuxt/
+Sitemap: https://china-totebag-factory.com/sitemap.xml
